@@ -1,0 +1,22 @@
+# Private environment files
+.env
+**/.env
+
+# Frontend packages & build output
+node_modules/
+dist/
+
+# Python & test cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Editor & OS files
+.vscode/
+.DS_Store
+
+# Local helper files
+CODEBASE_BUNDLE_FOR_CLAUDE.xml
+PROJECT_MASTER_DOSSIER_FOR_CLAUDE.md

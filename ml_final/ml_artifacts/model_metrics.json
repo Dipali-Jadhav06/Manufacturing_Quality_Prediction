@@ -1,0 +1,361 @@
+{
+  "models": [
+    {
+      "name": "Logistic Regression",
+      "accuracy": 0.7916666666666666,
+      "precision": 0.7934945077864294,
+      "recall": 0.7933253558948776,
+      "f1": 0.7928321678321678,
+      "cvAccuracy": 0.8270833333333334,
+      "cvF1": 0.824119989407143,
+      "cvStd": 0.0533588802215439
+    },
+    {
+      "name": "SVM",
+      "accuracy": 0.7916666666666666,
+      "precision": 0.795857590685177,
+      "recall": 0.7928365973416029,
+      "f1": 0.7932642429089567,
+      "cvAccuracy": 0.79375,
+      "cvF1": 0.7882679927724742,
+      "cvStd": 0.0442610166695519
+    },
+    {
+      "name": "CatBoost",
+      "accuracy": 0.775,
+      "precision": 0.7814670961222685,
+      "recall": 0.7743854937959498,
+      "f1": 0.7758571091237565,
+      "cvAccuracy": 0.76875,
+      "cvF1": 0.7641402253703669,
+      "cvStd": 0.042140244384764255
+    },
+    {
+      "name": "Random Forest",
+      "accuracy": 0.7416666666666667,
+      "precision": 0.7537942077415761,
+      "recall": 0.739752924124448,
+      "f1": 0.7445962609512875,
+      "cvAccuracy": 0.7604166666666667,
+      "cvF1": 0.7548457627676347,
+      "cvStd": 0.03545894763583079
+    },
+    {
+      "name": "XGBoost",
+      "accuracy": 0.7083333333333334,
+      "precision": 0.7190851565851566,
+      "recall": 0.7072776335846414,
+      "f1": 0.7115673195528005,
+      "cvAccuracy": 0.7354166666666666,
+      "cvF1": 0.731067062928624,
+      "cvStd": 0.028604469091124136
+    },
+    {
+      "name": "LightGBM",
+      "accuracy": 0.7,
+      "precision": 0.7157219973009447,
+      "recall": 0.6985071328786567,
+      "f1": 0.7045696437502138,
+      "cvAccuracy": 0.7520833333333333,
+      "cvF1": 0.7462493588274803,
+      "cvStd": 0.03710402453291681
+    },
+    {
+      "name": "Decision Tree",
+      "accuracy": 0.5916666666666667,
+      "precision": 0.6057548234811165,
+      "recall": 0.591889416972843,
+      "f1": 0.5951326879485028,
+      "cvAccuracy": 0.61875,
+      "cvF1": 0.6072438382697739,
+      "cvStd": 0.01754364631064308
+    }
+  ],
+  "best": "Logistic Regression",
+  "confusion": {
+    "labels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "matrix": [
+      [
+        24,
+        5,
+        0,
+        0
+      ],
+      [
+        7,
+        23,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        21,
+        2
+      ],
+      [
+        0,
+        0,
+        4,
+        27
+      ]
+    ]
+  },
+  "perClass": [
+    {
+      "key": 1,
+      "label": "Waste",
+      "precision": 0.7741935483870968,
+      "recall": 0.8275862068965517,
+      "f1": 0.8,
+      "support": 29
+    },
+    {
+      "key": 2,
+      "label": "Acceptable",
+      "precision": 0.71875,
+      "recall": 0.696969696969697,
+      "f1": 0.7076923076923077,
+      "support": 33
+    },
+    {
+      "key": 3,
+      "label": "Target",
+      "precision": 0.75,
+      "recall": 0.7777777777777778,
+      "f1": 0.7636363636363637,
+      "support": 27
+    },
+    {
+      "key": 4,
+      "label": "Inefficient",
+      "precision": 0.9310344827586207,
+      "recall": 0.8709677419354839,
+      "f1": 0.9,
+      "support": 31
+    }
+  ],
+  "selectedFeatures": [
+    "APVs - Specific injection pressure peak value",
+    "Melt temperature",
+    "SKs - Clamping force peak value",
+    "SVo - Shot volume",
+    "ZUx - Cycle time",
+    "Mm - Torque mean value current cycle"
+  ],
+  "ranking": [
+    {
+      "feature": "APVs - Specific injection pressure peak value",
+      "anova_f": 208.17238210021063,
+      "mutual_info": 0.4278162879553604,
+      "abs_pearson": 0.7528851583138222,
+      "rf_importance": 0.1385424258535744,
+      "rank_anova_f": 1.0,
+      "rank_mutual_info": 1.0,
+      "rank_abs_pearson": 1.0,
+      "rank_rf_importance": 1.0,
+      "avg_rank": 1.0
+    },
+    {
+      "feature": "Melt temperature",
+      "anova_f": 166.80769485672184,
+      "mutual_info": 0.40840601130340537,
+      "abs_pearson": 0.7157233282555825,
+      "rf_importance": 0.11460803890413652,
+      "rank_anova_f": 4.0,
+      "rank_mutual_info": 2.0,
+      "rank_abs_pearson": 4.0,
+      "rank_rf_importance": 3.0,
+      "avg_rank": 3.25
+    },
+    {
+      "feature": "SKs - Clamping force peak value",
+      "anova_f": 167.65014947947307,
+      "mutual_info": 0.3422202640845504,
+      "abs_pearson": 0.7158963875835269,
+      "rf_importance": 0.11947813849564538,
+      "rank_anova_f": 3.0,
+      "rank_mutual_info": 6.0,
+      "rank_abs_pearson": 3.0,
+      "rank_rf_importance": 2.0,
+      "avg_rank": 3.5
+    },
+    {
+      "feature": "SVo - Shot volume",
+      "anova_f": 168.22127473769814,
+      "mutual_info": 0.3354837852161612,
+      "abs_pearson": 0.7161381694325843,
+      "rf_importance": 0.10825415888578047,
+      "rank_anova_f": 2.0,
+      "rank_mutual_info": 7.0,
+      "rank_abs_pearson": 2.0,
+      "rank_rf_importance": 5.0,
+      "avg_rank": 4.0
+    },
+    {
+      "feature": "ZUx - Cycle time",
+      "anova_f": 160.6173816610215,
+      "mutual_info": 0.38830209000090066,
+      "abs_pearson": 0.7086565463285187,
+      "rf_importance": 0.1062689605271622,
+      "rank_anova_f": 5.0,
+      "rank_mutual_info": 3.0,
+      "rank_abs_pearson": 5.0,
+      "rank_rf_importance": 6.0,
+      "avg_rank": 4.75
+    },
+    {
+      "feature": "Mm - Torque mean value current cycle",
+      "anova_f": 148.5893868424621,
+      "mutual_info": 0.38828015063607757,
+      "abs_pearson": 0.6943732234037129,
+      "rf_importance": 0.11121329960301073,
+      "rank_anova_f": 6.0,
+      "rank_mutual_info": 4.0,
+      "rank_abs_pearson": 6.0,
+      "rank_rf_importance": 4.0,
+      "avg_rank": 5.0
+    },
+    {
+      "feature": "time_to_fill",
+      "anova_f": 147.1335757947395,
+      "mutual_info": 0.3459480233181602,
+      "abs_pearson": 0.691888936678147,
+      "rf_importance": 0.09267596277834843,
+      "rank_anova_f": 7.0,
+      "rank_mutual_info": 5.0,
+      "rank_abs_pearson": 7.0,
+      "rank_rf_importance": 7.0,
+      "avg_rank": 6.5
+    },
+    {
+      "feature": "SKx - Closing force",
+      "anova_f": 23.23293122320057,
+      "mutual_info": 0.08108286733824466,
+      "abs_pearson": 0.3513724428132029,
+      "rf_importance": 0.035558886302469055,
+      "rank_anova_f": 8.0,
+      "rank_mutual_info": 8.0,
+      "rank_abs_pearson": 8.0,
+      "rank_rf_importance": 10.0,
+      "avg_rank": 8.5
+    },
+    {
+      "feature": "Mold temperature",
+      "anova_f": 19.812034758694125,
+      "mutual_info": 0.07616151600071719,
+      "abs_pearson": 0.3209060522980022,
+      "rf_importance": 0.03554826894242889,
+      "rank_anova_f": 10.0,
+      "rank_mutual_info": 9.0,
+      "rank_abs_pearson": 10.0,
+      "rank_rf_importance": 11.0,
+      "avg_rank": 10.0
+    },
+    {
+      "feature": "CPn - Screw position at the end of hold pressure",
+      "anova_f": 21.36660933867609,
+      "mutual_info": 0.024508364356406798,
+      "abs_pearson": 0.33858564002605473,
+      "rf_importance": 0.03576373049504126,
+      "rank_anova_f": 9.0,
+      "rank_mutual_info": 13.0,
+      "rank_abs_pearson": 9.0,
+      "rank_rf_importance": 9.0,
+      "avg_rank": 10.0
+    },
+    {
+      "feature": "ZDx - Plasticizing time",
+      "anova_f": 12.762633602004616,
+      "mutual_info": 0.042466822769115176,
+      "abs_pearson": 0.2701995432392542,
+      "rf_importance": 0.03978056322560595,
+      "rank_anova_f": 12.0,
+      "rank_mutual_info": 11.0,
+      "rank_abs_pearson": 12.0,
+      "rank_rf_importance": 8.0,
+      "avg_rank": 10.75
+    },
+    {
+      "feature": "Ms - Torque peak value current cycle",
+      "anova_f": 18.76063173389948,
+      "mutual_info": 0.04447704926333218,
+      "abs_pearson": 0.3181256535980234,
+      "rf_importance": 0.03302442318820681,
+      "rank_anova_f": 11.0,
+      "rank_mutual_info": 10.0,
+      "rank_abs_pearson": 11.0,
+      "rank_rf_importance": 12.0,
+      "avg_rank": 11.0
+    },
+    {
+      "feature": "APSs - Specific back pressure peak value",
+      "anova_f": 10.864201921991734,
+      "mutual_info": 0.04018096333107746,
+      "abs_pearson": 0.24909846163659075,
+      "rf_importance": 0.02928314279859002,
+      "rank_anova_f": 13.0,
+      "rank_mutual_info": 12.0,
+      "rank_abs_pearson": 13.0,
+      "rank_rf_importance": 13.0,
+      "avg_rank": 12.75
+    }
+  ],
+  "preprocessing": [
+    {
+      "title": "Missing values",
+      "status": "ok",
+      "detail": "No missing values found."
+    },
+    {
+      "title": "Duplicate records",
+      "status": "ok",
+      "detail": "No duplicate rows found."
+    },
+    {
+      "title": "Target type",
+      "status": "ok",
+      "detail": "Target converted from float to integer class labels."
+    },
+    {
+      "title": "Constant features",
+      "status": "ok",
+      "detail": "No constant features found."
+    },
+    {
+      "title": "Outliers (IQR method)",
+      "status": "ok",
+      "detail": "Outliers are kept. This is real factory data, so extreme values are normal process variation."
+    },
+    {
+      "title": "Class balance",
+      "status": "ok",
+      "detail": "Classes are balanced. No resampling needed."
+    },
+    {
+      "title": "Train-test split",
+      "status": "ok",
+      "detail": "80/20 stratified split: 480 training rows, 120 testing rows."
+    },
+    {
+      "title": "Feature scaling",
+      "status": "ok",
+      "detail": "StandardScaler is part of the Logistic Regression and SVM pipelines, so it is fitted on training data only."
+    },
+    {
+      "title": "Feature selection",
+      "status": "ok",
+      "detail": "Top 6 features by average rank of ANOVA, Mutual Information, Pearson and Random Forest importance."
+    }
+  ],
+  "split": {
+    "train": 480,
+    "test": 120,
+    "rowsAfterCleaning": 600
+  }
+}

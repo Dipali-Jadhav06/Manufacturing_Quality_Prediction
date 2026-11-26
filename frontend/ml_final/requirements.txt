@@ -1,0 +1,12 @@
+# Tested with: scikit-learn 1.8, xgboost 3.4, lightgbm 4.7, catboost 1.2, shap 0.53
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+catboost
+shap
+joblib
+matplotlib
+seaborn
+jupyter
